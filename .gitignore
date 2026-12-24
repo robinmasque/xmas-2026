@@ -1,0 +1,6 @@
+# Only the locked files in docs/ may be committed.
+# Photos, story text, codes and unlocked previews stay on this Mac.
+/*
+!/.gitignore
+!/docs/
+.DS_Store
